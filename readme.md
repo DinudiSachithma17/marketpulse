@@ -30,7 +30,27 @@ The platform aims to transform raw financial data into meaningful insights throu
 
 ## Project Status
 
-🚧 Planning and initial repository setup.
+**Current Phase: Data Ingestion**
+
+### Completed
+- [x] Project initialization and repository setup
+- [x] Data source identification (Alpha Vantage and SEC EDGAR)
+- [x] Python-based stock market data ingestion pipeline
+- [x] Successfully ingested stock data for 18 companies
+- [x] SEC EDGAR Company Facts ingestion pipeline
+- [x] Successfully ingested financial data for all 50 companies
+
+### In Progress
+- [ ] Complete stock market data ingestion for the remaining 32 companies
+- [ ] Extract and structure company financial metrics
+- [ ] Develop data validation and cleaning processes
+
+### Upcoming
+- [ ] PostgreSQL database integration
+- [ ] Data warehouse design and implementation
+- [ ] SQL transformations and dbt
+- [ ] Airflow orchestration
+- [ ] Power BI dashboard development
 
 ## Disclaimer
 
