@@ -1,0 +1,6 @@
+ticker,fallback_method,valid_from,valid_to
+AEP,calculated,2014-01-01,2025-12-31
+CAT,calculated,2011-01-01,2025-12-31
+ECL,calculated,2011-01-01,2019-12-31
+SO,calculated,2007-01-01,2022-12-31
+MA,direct_profit_loss,2014-01-01,2025-12-31

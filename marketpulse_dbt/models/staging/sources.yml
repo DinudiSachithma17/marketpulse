@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: Raw data ingested from external APIs.
+
+    tables:
+      - name: stock_prices_weekly
+        description: Weekly adjusted stock prices from Alpha Vantage.
+
+      - name: sec_facts
+        description: Corporate financial observations from SEC EDGAR.
+
+  - name: config
+    schema: config
+    description: Configuration tables for financial data transformation.
+
+    tables:
+      - name: revenue_mapping
+        description: Company-specific revenue tag mapping rules.

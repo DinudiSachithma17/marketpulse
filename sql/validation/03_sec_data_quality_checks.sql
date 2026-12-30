@@ -611,3 +611,27 @@ FROM raw.sec_facts
 WHERE tag = 'NumberOfReportableSegments'
     AND unit = 'USD'
 ORDER BY ticker, filed_date;
+
+-- Validation findings:
+-- Company: DE (Deere & Company)
+-- Tag: NumberOfReportableSegments
+-- Four observations use USD as the measurement unit.
+-- All four observations contain the value 4.
+
+-- Source investigation:
+-- Original SEC JSON contains five observations.
+-- One observation uses the unit segment.
+-- Four observations use the unit USD.
+-- The concept description confirms that the
+-- financial concept represents a segment count.
+
+-- Conclusion:
+-- The unit inconsistency exists in the source data.
+-- It was not introduced by our extraction or loading.
+-- The underlying source-level cause remains unverified.
+
+-- Decision:
+-- Preserve original observations in the raw layer.
+-- Apply concept-specific unit validation during
+-- transformation.
+-- Do not automatically replace USD with segment.

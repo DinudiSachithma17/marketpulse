@@ -1,0 +1,15 @@
+version: 2
+
+seeds:
+  - name: weekly_trading_calendar
+    description: >
+      Weekly NYSE trading calendar containing the final
+      scheduled trading date, market closing timestamp
+      and number of trading sessions for each week.
+
+    config:
+      column_types:
+        week_start: date
+        expected_trading_date: date
+        expected_market_close: timestamptz
+        trading_sessions: integer
